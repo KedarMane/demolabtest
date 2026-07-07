@@ -1,0 +1,26 @@
+[2026-07-07-13-35-11-759]
+Actions=@Invalid()
+Application=lxqt-powermanagement
+Body=Charging (88%)
+Hints=@Variant(\0\0\0\b\0\0\0\0)
+Icon=lxqt-powermanagement
+Summary=Battery Present
+TimeOut=10000
+
+[2026-07-07-13-35-12-742]
+Actions=0, Configure...
+Application=lxqt-powermanagement
+Body="You are running LXQt Power Management for the first time.<br/>You can configure it from settings... "
+Hints=@Variant(\0\0\0\b\0\0\0\0)
+Icon=
+Summary=Power Management
+TimeOut=10000
+
+[2026-07-07-13-35-16-760]
+Actions=@Invalid()
+Application=snapd-installation-monitor
+Body="Finalizing installation of snaps, please wait..."
+Hints=@Variant(\0\0\0\b\0\0\0\0)
+Icon=dialog-information
+Summary=Installation Notice
+TimeOut=15000

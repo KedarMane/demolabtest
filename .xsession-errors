@@ -1,0 +1,405 @@
+Xsession: X session started for cdac at Tuesday 07 July 2026 01:34:49 PM IST
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+dbus-update-activation-environment: setting DISPLAY=:0
+dbus-update-activation-environment: setting XAUTHORITY=/tmp/xauth_PvXSPn
+dbus-update-activation-environment: setting XDG_CURRENT_DESKTOP=LXQt
+localuser:cdac being added to access control list
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting SHELL=/bin/bash
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting XDG_CONFIG_DIRS=/etc/xdg/xdg-Lubuntu:/etc/xdg
+dbus-update-activation-environment: setting LC_ADDRESS=en_IN
+dbus-update-activation-environment: setting LC_NAME=en_IN
+dbus-update-activation-environment: setting DESKTOP_SESSION=Lubuntu
+dbus-update-activation-environment: setting LC_MONETARY=en_IN
+dbus-update-activation-environment: setting PWD=/home/cdac
+dbus-update-activation-environment: setting XDG_SESSION_DESKTOP=LXQt
+dbus-update-activation-environment: setting LOGNAME=cdac
+dbus-update-activation-environment: setting XDG_SESSION_TYPE=x11
+dbus-update-activation-environment: setting GPG_AGENT_INFO=/run/user/1000/gnupg/S.gpg-agent:0:1
+dbus-update-activation-environment: setting XAUTHORITY=/tmp/xauth_PvXSPn
+dbus-update-activation-environment: setting HOME=/home/cdac
+dbus-update-activation-environment: setting LC_PAPER=en_IN
+dbus-update-activation-environment: setting LANG=en_IN
+dbus-update-activation-environment: setting XDG_CURRENT_DESKTOP=LXQt
+dbus-update-activation-environment: setting XDG_SESSION_CLASS=user
+dbus-update-activation-environment: setting LC_IDENTIFICATION=en_IN
+dbus-update-activation-environment: setting USER=cdac
+dbus-update-activation-environment: setting DISPLAY=:0
+dbus-update-activation-environment: setting SHLVL=0
+dbus-update-activation-environment: setting LC_TELEPHONE=en_IN
+dbus-update-activation-environment: setting LC_MEASUREMENT=en_IN
+dbus-update-activation-environment: setting XDG_RUNTIME_DIR=/run/user/1000
+dbus-update-activation-environment: setting DEBUGINFOD_URLS=https://debuginfod.ubuntu.com 
+dbus-update-activation-environment: setting LC_TIME=en_IN
+dbus-update-activation-environment: setting XDG_DATA_DIRS=/usr/share/Lubuntu:/usr/local/share:/usr/share:/var/lib/snapd/desktop
+dbus-update-activation-environment: setting PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+dbus-update-activation-environment: setting LC_NUMERIC=en_IN
+dbus-update-activation-environment: setting _=/usr/bin/dbus-update-activation-environment
+qt.qpa.services: Failed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: App info not found for ''")
+qt.qpa.services: Failed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: App info not found for ''")
+New PolkitAgentListener  0x59b711670f10
+Adding new listener  PolkitQt1::Agent::Listener(0x7fffb21aaaf0) for  0x59b711670f10
+No user preferences available. Attempting auto-detection.
+isPrimaryInstance
+
+Panel backend: "xcb" 
+
+systemd: "CanHibernate" = "na"
+dbusGetProperty: QDBusInterface is invalid "org.freedesktop.UPower" "/org/freedesktop/UPower" "org.freedesktop.DBus.Properties" "CanHibernate"
+dbusCall: QDBusInterface is invalid "org.freedesktop.ConsoleKit" "/org/freedesktop/ConsoleKit/Manager" "org.freedesktop.ConsoleKit.Manager" "CanHibernate"
+systemd: "CanSuspend" = "yes"
+systemd: "CanReboot" = "yes"
+qt.qpa.services: Failed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: App info not found for ''")
+systemd: "CanPowerOff" = "yes"
+starting
+[Notice] Started
+WinIdChange 1e00008 handle QWidgetWindow(0x63b8342d91e0, name="LXQtPanel panel1Window") QScreen(0x63b8336dfec0, name="Virtual-1")
+blueman-applet 13.34.59 WARNING  PluginManager:153 __load_plugin: Not loading DhcpClient because its conflict has higher priority
+blueman-applet 13.34.59 WARNING  PluginManager:153 __load_plugin: Not loading PPPSupport because its conflict has higher priority
+qt.dbus.integration: QDBusConnection: name 'org.freedesktop.UPower' had owner '' but we thought it was ':1.56'
+StatusNotifierProxy, services: QList()
+Manager selection claimed
+Translator is not loaded "qlipper_en_IN" "/usr/share/qlipper/translations"
+qt.qpa.services: Failed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: App info not found for ''")
+Error on DBus request(org.freedesktop.UPower.PowerProfiles,/org/freedesktop/UPower/PowerProfiles,ActiveProfile): QDBusError(org.freedesktop.DBus.Error.ServiceUnknown, The name org.freedesktop.UPower.PowerProfiles was not provided by any .service files)
+Error on DBus request(org.freedesktop.UPower.PowerProfiles,/org/freedesktop/UPower/PowerProfiles,Profiles): QDBusError(org.freedesktop.DBus.Error.ServiceUnknown, The name org.freedesktop.UPower.PowerProfiles was not provided by any .service files)
+BatteryChanged discharging: false chargeLevel: 88 actionTime: QTime(Invalid)
+Inhibit got: 32
+"PowerButton" "" ""
+"SuspendButton" "" ""
+"HibernateButton" "" ""
+Starting idlenesswatcher
+trying to dock window  14680071
+adding damage watch for  14680071
+Container window visible, stack below
+trying to undock window  14680071
+Service ":1.61" unregistered
+trying to dock window  14680083
+adding damage watch for  14680083
+qt.qpa.services: Failed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: App info not found for ''")
+Container window visible, stack below
+Service ":1.57" unregistered
+blueman-applet 13.35.24 WARNING  DiscvManager:122 update_menuitems: warning: Adapter is None
+qt.xkb.compose: failed to create compose table
+qt.xkb.compose: failed to create compose table
+BatteryChanged discharging: false chargeLevel: 89 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 90 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 91 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 92 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 93 actionTime: QTime(Invalid)
+qt.xkb.compose: failed to create compose table
+BatteryChanged discharging: false chargeLevel: 94 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 95 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 96 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 95 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 95 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 94 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 93 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 92 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 91 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 90 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 89 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 88 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 87 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 86 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 85 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 84 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 83 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 82 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 81 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 80 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 79 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 78 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 78 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 79 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 80 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 81 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 82 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 83 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 84 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 85 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 86 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 87 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 88 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 89 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 90 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 91 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 92 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 93 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 94 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 95 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 96 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 97 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 97 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 97 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 97 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 96 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 95 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 94 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 93 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 92 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 91 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 90 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 89 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 88 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 87 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 86 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 85 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 84 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 83 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 82 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 81 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 80 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 79 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 78 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 77 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 76 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 75 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 74 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 73 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 72 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 71 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 70 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 69 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 68 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 67 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 66 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 65 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 64 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 63 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 62 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 61 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 60 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 59 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 58 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 57 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 56 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 55 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 54 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 53 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 52 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 51 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 50 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 49 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 48 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 47 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 46 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 45 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 44 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 43 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 42 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 41 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 40 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 39 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 38 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 37 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 36 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 35 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 34 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 33 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 32 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 31 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 30 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 30 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 31 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 32 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 33 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 34 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 35 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 36 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 37 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 38 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 39 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 40 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 41 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 42 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 43 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 44 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 45 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 48 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 49 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 50 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 51 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 52 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 53 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 54 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 55 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 56 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 57 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 58 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 59 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 60 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 61 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 62 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 63 actionTime: QTime(Invalid)
+execAction "/usr/share/applications/pcmanfm-qt.desktop"
+execAction "/usr/share/applications/pcmanfm-qt.desktop"
+libpxbackend-1.0.so: cannot open shared object file: No such file or directory
+Failed to load module: /home/cdac/snap/firefox/common/.cache/gio-modules/libgiolibproxy.so
+[Parent 32288, Main Thread] WARNING: Failed to parse /etc/xdg/xdg-Lubuntu/gtk-3.0/settings.ini: Permission denied: 'glib warning', file /build/firefox/parts/firefox/build/toolkit/xre/nsSigHandlers.cpp:201
+
+(firefox_firefox:32288): Gtk-WARNING **: 16:50:25.787: Failed to parse /etc/xdg/xdg-Lubuntu/gtk-3.0/settings.ini: Permission denied
+[Parent 32288, Main Thread] WARNING: Failed to mkdir /home/cdac/snap/firefox/8107/.config/ibus/bus: Not a directory: 'glib warning', file /build/firefox/parts/firefox/build/toolkit/xre/nsSigHandlers.cpp:201
+
+(firefox_firefox:32288): IBUS-WARNING **: 16:50:26.432: Failed to mkdir /home/cdac/snap/firefox/8107/.config/ibus/bus: Not a directory
+BatteryChanged discharging: false chargeLevel: 64 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 65 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 92 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 93 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 94 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 95 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 96 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 97 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 98 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 100 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 100 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 100 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 99 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 98 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 97 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 96 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 95 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 94 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 93 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 92 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 91 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 90 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 89 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 88 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 87 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 86 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 85 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 84 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 83 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 82 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 81 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 80 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 79 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 78 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 77 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 76 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 75 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 74 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 74 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 75 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 76 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 77 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 78 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 79 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 80 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 81 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 82 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 83 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 84 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 85 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 86 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 87 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 88 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 89 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 90 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 91 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 92 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 93 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 94 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 95 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 96 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 97 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 96 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 96 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 95 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 94 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 93 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 92 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 91 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 90 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 89 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 88 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 87 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 86 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 85 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 84 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 83 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 82 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 81 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 80 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 79 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 78 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 77 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 76 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 75 actionTime: QTime(Invalid)
+libEGL warning: DRI3 error: Could not get DRI3 device
+libEGL warning: Ensure your X server supports DRI3 to get accelerated rendering
+BatteryChanged discharging: true chargeLevel: 74 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 73 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 72 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 71 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 70 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 69 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 68 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 67 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 66 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 65 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 64 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 63 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 62 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 61 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 60 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 59 actionTime: QTime(Invalid)
+libEGL warning: DRI3 error: Could not get DRI3 device
+libEGL warning: Ensure your X server supports DRI3 to get accelerated rendering
+BatteryChanged discharging: true chargeLevel: 58 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 57 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 56 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 56 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 57 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 58 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 59 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 60 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 61 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 62 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 63 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 64 actionTime: QTime(Invalid)
+qt.xkb.compose: failed to create compose table
+BatteryChanged discharging: false chargeLevel: 65 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 66 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 67 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 68 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 69 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 70 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 71 actionTime: QTime(Invalid)
+BatteryChanged discharging: false chargeLevel: 77 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 79 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 79 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 78 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 77 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 76 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 75 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 74 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 73 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 72 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 71 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 70 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 69 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 68 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 67 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 66 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 65 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 64 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 63 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 62 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 61 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 60 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 59 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 58 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 57 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 56 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 55 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 54 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 53 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 52 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 51 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 50 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 49 actionTime: QTime(Invalid)
+BatteryChanged discharging: true chargeLevel: 48 actionTime: QTime(Invalid)
